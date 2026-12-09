@@ -1,4 +1,4 @@
-# Boost make.fun's newest posts on X
+# Boost make.fun's newest posts on X — entry by @tiwtods
 
 [![make.fun](https://make.fun/badge/boost-x-daily-20261208-2000.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000)
 
@@ -6,38 +6,41 @@
 
 [![reward](https://make.fun/badge/boost-x-daily-20261208-2000/SeemVakFir/boost-makefun-on-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261208-2000)
 
-Entry for the make.fun competition **Boost make.fun's newest posts on X**
-(`boost-x-daily-20261208-2000`).
+My entry for the make.fun bounty **Boost make.fun's newest posts on X**
+(slug `boost-x-daily-20261208-2000`): [the bounty page](https://make.fun/bounty/boost-x-daily-20261208-2000).
 
-[View the bounty on make.fun](https://make.fun/bounty/boost-x-daily-20261208-2000)
+## What I posted
 
-## The posts
+From my public X account **@tiwtods** I published four quote posts. Every
+one of them quotes a different post from the @makefunai pool, says
+something of my own about it, names make.fun or tags @makefunai, and
+carries my play code `makefun-sorbet-sequin-mint`. Each pool post I
+answered is liked from @tiwtods as well.
 
-Four quote posts from one public X account, **@tiwtods**, each quoting a
-different post from the @makefunai pool, each written in its own words with
-make.fun / @makefunai and the entrant's play code
-(`makefun-sorbet-sequin-mint`) in its text, and each make.fun post it
-answers liked from the same account:
+1. https://x.com/tiwtods/status/2130690869456142797 — on @makefunai's post
+   about Aaron Francis building Solo with AI coding agents.
+2. https://x.com/tiwtods/status/2130691321497371070 — on @makefunai's post
+   announcing the Token Radar bounty.
+3. https://x.com/tiwtods/status/2130691503781789875 — on @makefunai's post
+   about the run-length-encode bounty.
+4. https://x.com/tiwtods/status/2130691742139928685 — on @makefunai's post
+   about the pre-token DeFi dashboard bounty.
 
-1. https://x.com/tiwtods/status/2130690869456142797 — quotes @makefunai on
-   Aaron Francis building Solo with AI coding agents.
-2. https://x.com/tiwtods/status/2130691321497371070 — quotes @makefunai's
-   Token Radar bounty post (the token launch radar dashboard).
-3. https://x.com/tiwtods/status/2130691503781789875 — quotes @makefunai on
-   the run-length-encode (RLE) bounty.
-4. https://x.com/tiwtods/status/2130691742139928685 — quotes @makefunai on
-   the DeFi pre-token dashboard bounty.
+Scoring, per the bounty rules: a repost of one of my posts is worth 2
+points, a quote of it 2 points, and a like 1 point, all read at the
+deadline. Tied scores fall back to total views, then to the earlier
+receipt, so there is nothing left to do after posting but keep the
+likes on the pool posts in place until the results are out.
 
-The score is 2 points for each repost and each quote and 1 point for each
-like these four posts draw by the deadline; places go by that score.
+## The program
 
-## How it works
+`main.ts` first reads `POSTS.json` and checks the list before doing
+anything else: between one and four addresses, every one an x.com post
+address, no post listed twice, and all of them from a single account.
+Only then does it copy `POSTS.json` from the repository root into the
+output directory and print the posts it shipped.
 
-`main.ts` copies `POSTS.json` from the repository root to
-`/output/POSTS.json` and exits 0 — the posts themselves are the entry, and
-the house reads their addresses from the submitted repository.
-
-## Run it
+## Running it locally
 
 ```sh
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
